@@ -1,0 +1,2 @@
+Example:
+python3 firewall_log_analyzer.py --log sample_logs/sample_firewall.log --out report.csv --summary summary.txt
