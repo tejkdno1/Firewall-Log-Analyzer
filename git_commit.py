@@ -57,7 +57,7 @@ def main():
         else:
             print("To fix: cd into your repo (where .git exists) or enable AUTO_INIT_REPO.")
             print("Example:")
-            print(f"  cd /Users/tejkdno1/Documents/GitHub/Firewall-Log-Analyzer")
+            print(f"  cd /Users/etc/etc/etc/yourfile.git")
             print("  python3 git_commit.py")
             sys.exit(2)
 
